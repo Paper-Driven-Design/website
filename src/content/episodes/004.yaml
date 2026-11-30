@@ -1,0 +1,140 @@
+number: 4
+season: 1
+title: "CO GDY POŻERA CIĘ STRES W PRACY?"
+shortTitle: "PDD #004 — Co gdy pożera Cię stres w pracy?"
+status: published
+badge: "NAJNOWSZY"
+date: 2026-11-30T14:00:00.000Z
+dateLabel: "30 listopada 2026"
+monthLabel: "LISTOPAD 2026"
+duration: "40:21"
+durationMinutes: 40
+hostsNote: "Gość: Szymon Waluś, trener pracy z ciałem"
+
+summary: >-
+  Pierwszy odcinek z gościem i pierwszy spoza tematów IT. Z Szymonem Walusiem, trenerem pracy
+  z ciałem, rozmawiamy o tym, co stres robi z ciałem przed rozmową z klientem, demo czy
+  wystąpieniem i jak go rozpoznać, zanim zacznie podejmować decyzje za nas.
+
+lead: >-
+  Rozmowa z klientem, demo przed szefem, wystąpienie na konferencji, mail od przełożonego. Co
+  się dzieje w ciele, kiedy pożera nas stres w pracy, i co z tym zrobić? W pierwszym odcinku z
+  gościem rozmawiamy z Szymonem Walusiem, trenerem pracy z ciałem, który na co dzień pomaga
+  ludziom redukować stres metodą TRE i pracą z układem nerwowym.
+
+description: >-
+  Zaczynamy od TRE (Trauma Release Exercises) dr. Davida Berceliego i drżeń neurogennych:
+  dlaczego wystraszony pies się trzęsie, dzieci po bombardowaniu drżą, a dorośli siedzą
+  zaciśnięci. Potem bierzemy na warsztat programistkę, która nie chce rozmawiać z klientem:
+  dwa konteksty (zobowiązanie w pracy i relacja), poczucie kontroli przy komputerze i jego
+  brak w relacji, konflikt wewnętrzny, który prowadzi do kryzysu, problemów ze snem,
+  bruksizmu i decyzji podejmowanych z miejsca przeciążenia. Szymon tłumaczy autonomiczny
+  układ nerwowy i teorię poliwagalną: walka, ucieczka, zamrożenie i zaangażowanie społeczne.
+  Do tego szybkie sposoby na pięć minut przed trudnym spotkaniem, metoda Jacobsona,
+  współregulacja przy drugiej osobie, sygnały ostrzegawcze, na które warto zwrócić uwagę,
+  i odpowiedź na pytanie, czy da się tego nauczyć. To rozmowa o doświadczeniach i metodach
+  pracy z ciałem, a nie porada medyczna.
+
+tags:
+  - SOFT SKILLS
+  - GOŚĆ
+
+topics:
+  - STRES
+  - UKŁAD NERWOWY
+  - TRE
+  - WYSTĄPIENIA PUBLICZNE
+
+audio:
+  url: "https://d3057vo2xyrx9j.cloudfront.net/episodes/004-co-gdy-pozera-cie-stres-w-pracy.mp3"
+  bytes: 38740782
+  size: "37 MB"
+  quality: "128 kbps"
+
+youtube: "https://youtu.be/nA5pYL877go"
+image: "https://d3057vo2xyrx9j.cloudfront.net/images/episodes/004-co-gdy-pozera-cie-stres-w-pracy-3000x3000.jpg"
+
+chapters:
+  - { time: "00:00", seconds: 0, title: "Specjalny odcinek: pierwszy gość i pierwszy temat spoza IT" }
+  - { time: "00:53", seconds: 53, title: "Szymon Waluś: praca przez ciało i z nieświadomością" }
+  - { time: "02:03", seconds: 123, title: "TRE, czyli Trauma Release Exercises, i drżenia neurogenne" }
+  - { time: "04:07", seconds: 247, title: "Wystraszony pies i dzieci w okopach: drżenie to naturalny odruch" }
+  - { time: "05:10", seconds: 310, title: "Brak kulturowego przyzwolenia na strach i drżenie" }
+  - { time: "06:44", seconds: 404, title: "Wystąpienia publiczne i trudny telefon do szefa" }
+  - { time: "07:52", seconds: 472, title: "„Nie po to poszedłem do IT, żeby rozmawiać z ludźmi”" }
+  - { time: "08:17", seconds: 497, title: "Programistka, która nie chce rozmawiać z klientem" }
+  - { time: "09:41", seconds: 581, title: "Dwa konteksty: zobowiązanie w pracy i relacja" }
+  - { time: "10:21", seconds: 621, title: "„All the shit happens in relations”: kontrola przy komputerze, jej brak w relacji" }
+  - { time: "12:22", seconds: 742, title: "Zanim poczujesz stres w ciele: myślenie tunelowe" }
+  - { time: "13:41", seconds: 821, title: "Trudność z klientem a wzorce z najbliższych relacji" }
+  - { time: "14:59", seconds: 899, title: "Konflikt wewnętrzny i kryzys: sen, koncentracja, „ostry umysł”" }
+  - { time: "16:46", seconds: 1006, title: "Objawy psychosomatyczne: napięcie, bruksizm, fizjoterapeuta" }
+  - { time: "17:42", seconds: 1062, title: "Decyzje podejmowane z miejsca przeciążenia" }
+  - { time: "18:43", seconds: 1123, title: "Kiedy iść do specjalisty: regulacja autonomicznego układu nerwowego" }
+  - { time: "20:06", seconds: 1206, title: "Senność i zamrożenie, czyli stres, który nie wygląda na stres" }
+  - { time: "21:26", seconds: 1286, title: "Teoria poliwagalna: zaangażowanie społeczne jako stan optymalny" }
+  - { time: "22:35", seconds: 1355, title: "5 minut przed spotkaniem: poczuj stopy na ziemi" }
+  - { time: "23:42", seconds: 1422, title: "Trzęsienie na żądanie i rozglądanie się dookoła" }
+  - { time: "25:09", seconds: 1509, title: "Rada przed prelekcją: poskacz po scenie" }
+  - { time: "26:09", seconds: 1569, title: "Pik stresu: tuż przed wejściem albo dwie godziny wcześniej" }
+  - { time: "27:10", seconds: 1630, title: "Doświadczeni prelegenci i zawodowi muzycy też się stresują" }
+  - { time: "28:31", seconds: 1711, title: "Metoda Jacobsona: napinanie i rozluźnianie mięśni" }
+  - { time: "30:46", seconds: 1846, title: "Współregulacja: układ nerwowy uspokaja się przy drugiej osobie" }
+  - { time: "31:43", seconds: 1903, title: "Sygnały ostrzegawcze: sen, skóra, infekcje, ból, płytki oddech" }
+  - { time: "34:06", seconds: 2046, title: "Trudność w sytuacjach, które obiektywnie nie zagrażają" }
+  - { time: "34:39", seconds: 2079, title: "Czy da się tego nauczyć? Potencjał zamiast przeciążeń" }
+  - { time: "36:22", seconds: 2182, title: "David Beckham i porażka, która zbudowała" }
+  - { time: "38:33", seconds: 2313, title: "Kryzys rozwojowy: od raczkowania do chodzenia" }
+  - { time: "39:13", seconds: 2353, title: "Polecajka: Peter A. Levine, „Obudźcie tygrysa”" }
+
+takeaways:
+  - title: "Drżenie to naturalny sposób rozładowania stresu"
+    text: "Wystraszony pies się trzęsie, dzieci po bombardowaniu drżą, a dorośli siedzą zaciśnięci, bo kulturowo nie mamy na to przyzwolenia. Zatrzymany w mięśniach stres zostaje w ciele jako chroniczne napięcie, a TRE uczy, jak bezpiecznie pozwolić mu wybrzmieć."
+  - title: "Trudności zaczynają się w relacjach"
+    text: "Przy komputerze mamy poczucie kontroli, w relacji z klientem albo publicznością dużo mniej. Programistka, która unika rozmów z klientem, często wnosi do pracy to, czego nauczyła się o relacjach dużo wcześniej, a nierozwiązany konflikt wewnętrzny kosztuje ją sen, koncentrację i dobre decyzje."
+  - title: "Stres nie zawsze wygląda na stres"
+    text: "Oprócz walki i ucieczki jest zamrożenie: senność, odcięcie, brak czucia po mailu od szefa. Sygnały ostrzegawcze to dłuższe problemy ze snem, zmiany skórne, częste infekcje, napięcie i ból bez jasnej przyczyny, płytki oddech i trudność w sytuacjach, które obiektywnie nie zagrażają."
+  - title: "Szybka pomoc jest, ale to maraton"
+    text: "Przed trudnym spotkaniem pomaga poczuć stopy na ziemi, potrząsnąć ciałem, rozejrzeć się albo napiąć i rozluźnić mięśnie. Trwała zmiana to jednak praca na miesiące, najlepiej z kimś, przy kim układ nerwowy może się wyregulować. I tak, tego da się nauczyć."
+
+resources:
+  - kind: "Metoda · TRE"
+    title: "TRE, dr David Berceli"
+    text: "Tension & Trauma Releasing Exercises: siedem ćwiczeń, które wywołują drżenia neurogenne i pomagają rozładować nagromadzone w mięśniach napięcie. Od tej metody zaczyna się rozmowa z Szymonem."
+    cta: "Czytaj na treglobal.org"
+    href: "https://treglobal.org/about-dr-david-berceli/"
+    icon: "self_improvement"
+    ctaIcon: "open_in_new"
+    accent: "primary"
+  - kind: "Teoria · Stephen Porges"
+    title: "Teoria poliwagalna"
+    text: "Walka, ucieczka, zamrożenie i zaangażowanie społeczne, czyli stan, w którym organizm się regeneruje i łatwo wchodzimy w relacje z innymi ludźmi."
+    cta: "Czytaj na polyvagalinstitute.org"
+    href: "https://www.polyvagalinstitute.org/whatispolyvagaltheory"
+    icon: "neurology"
+    ctaIcon: "open_in_new"
+    accent: "primary"
+  - kind: "Książka · polecajka gościa"
+    title: "Peter A. Levine, „Obudźcie tygrysa. Leczenie traumy”"
+    text: "Książka twórcy Somatic Experiencing o tym, jak energia zatrzymana w ciele po trudnych doświadczeniach może zostać przetransformowana i uwolniona."
+    cta: "O książce (Waking the Tiger)"
+    href: "https://en.wikipedia.org/wiki/Waking_the_Tiger"
+    icon: "menu_book"
+    ctaIcon: "open_in_new"
+    accent: "tertiary"
+  - kind: "Metoda · relaksacja"
+    title: "Trening relaksacyjny Jacobsona"
+    text: "Napinanie i rozluźnianie kolejnych grup mięśni. Doraźnie przekierowuje uwagę do ciała, a regularnie uczy odróżniać napięcie od rozluźnienia."
+    cta: "Czytaj na Wikipedii"
+    href: "https://en.wikipedia.org/wiki/Progressive_muscle_relaxation"
+    icon: "spa"
+    ctaIcon: "open_in_new"
+    accent: "neutral"
+  - kind: "Metoda · praca z traumą"
+    title: "Somatic Experiencing"
+    text: "Metoda Petera Levine'a, o której Szymon wspomina przy polecanej książce: praca z traumą i stresem przez ciało i układ nerwowy."
+    cta: "Otwórz somaticexperiencing.com"
+    href: "https://www.somaticexperiencing.com/"
+    icon: "psychology"
+    ctaIcon: "open_in_new"
+    accent: "neutral"
