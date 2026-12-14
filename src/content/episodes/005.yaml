@@ -1,0 +1,152 @@
+number: 5
+season: 1
+title: "CZY AI DOWIOZŁO? JAKI JEST STAN NA KONIEC ROKU?"
+shortTitle: "PDD #005 — Czy AI dowiozło? Jaki jest stan na koniec roku?"
+status: published
+badge: "NAJNOWSZY"
+date: 2026-12-15T09:00:00.000Z
+dateLabel: "15 grudnia 2026"
+monthLabel: "GRUDZIEŃ 2026"
+duration: "47:49"
+durationMinutes: 48
+
+summary: >-
+  Koniec roku, czas na rozliczenie. Bierzemy na warsztat głośne zapowiedzi wokół AI: 90% kodu
+  pisanego przez modele, zwolnienia białych kołnierzyków i AGI „w tym roku”, i zestawiamy je
+  ze statystykami rynku oraz z tym, jak sami pracujemy z AI.
+
+lead: >-
+  90% kodu pisanego przez AI, 15% mniej etatów dla białych kołnierzyków, AGI do końca roku.
+  Na koniec roku sprawdzamy, które zapowiedzi się spełniły, co mówią ankiety i oferty pracy
+  i jak AI faktycznie zmieniło naszą codzienną pracę architektów.
+
+description: >-
+  Zaczynamy od własnego workflow: mniej programowania, więcej pracy architekta, agenci,
+  którzy implementują, generują shortsy z FFmpega i klikają za nas w przeglądarce, a do tego
+  dość plików markdown. Potem weryfikujemy zapowiedzi: 90% kodu pisanego przez AI i adopcję
+  w enterprise, ankietę Stack Overflow (coraz więcej osób używa AI, coraz mniej je lubi),
+  data center i ceny prądu, prognozę Morgan Stanley o zwolnieniach i to, co naprawdę dzieje
+  się z ofertami pracy w USA, Europie i Polsce. Rozmawiamy o produktywności i badaniu
+  McKinseya (80% czuje się produktywniej, 37% widzi wpływ na wynik finansowy), o teatrze
+  produktywności, pętlach weryfikacji i o tym, że zweryfikujemy tylko to, na czym się znamy.
+  Na koniec AGI w wydaniu Elona Muska i OpenAI oraz nasze predykcje na przyszły rok:
+  stabilizacja zamiast rewolucji, security, limity tokenów i rosnąca złożoność oprogramowania.
+
+tags:
+  - AI
+  - RYNEK IT
+
+topics:
+  - AI
+  - LLM
+  - PRODUKTYWNOŚĆ
+  - RYNEK PRACY
+  - PREDYKCJE
+
+audio:
+  url: "https://d3057vo2xyrx9j.cloudfront.net/episodes/005-czy-ai-dowiozlo.mp3"
+  bytes: 45904185
+  size: "44 MB"
+  quality: "128 kbps"
+
+image: "https://d3057vo2xyrx9j.cloudfront.net/images/episodes/005-czy-ai-dowiozlo-3000x3000.jpg"
+
+chapters:
+  - { time: "00:00", seconds: 0, title: "Czy AI dowiozło? Rozliczamy zapowiedzi na koniec roku" }
+  - { time: "01:19", seconds: 79, title: "Techniki Szymona w praktyce: prelekcja na Build Stuff w Wilnie" }
+  - { time: "02:53", seconds: 173, title: "Jak AI zmieniło pracę architekta w tym roku" }
+  - { time: "04:17", seconds: 257, title: "Dlaczego znienawidziłem pliki markdown" }
+  - { time: "05:22", seconds: 322, title: "Narzędzie miało zastąpić programistów, a pracy jest więcej" }
+  - { time: "06:04", seconds: 364, title: "Presja „jeszcze tylko jeden prompt” i tanie prototypy" }
+  - { time: "07:25", seconds: 445, title: "AI świetnie prototypuje, ale część inżynierska zostaje" }
+  - { time: "08:40", seconds: 520, title: "Shortsy z FFmpegiem i agent w Chromie: AI do nudnych zadań" }
+  - { time: "10:08", seconds: 608, title: "Czy LLM-y są deterministyczne?" }
+  - { time: "10:30", seconds: 630, title: "Moduły jak tablica Event Stormingu zamiast plików MD" }
+  - { time: "12:03", seconds: 723, title: "Zapowiedź nr 1: 90% kodu pisanego przez AI" }
+  - { time: "13:43", seconds: 823, title: "Adopcja w enterprise i lekcja z chmury publicznej" }
+  - { time: "14:22", seconds: 862, title: "Ankieta Stack Overflow: więcej osób używa AI, mniej je lubi" }
+  - { time: "16:05", seconds: 965, title: "Wypalenie przez AI i agent, który testuje aplikację" }
+  - { time: "17:14", seconds: 1034, title: "Testy E2E czy tokeny? LLM do dodawania dwóch do dwóch" }
+  - { time: "17:53", seconds: 1073, title: "Data center, zużycie prądu i rachunki mieszkańców" }
+  - { time: "20:55", seconds: 1255, title: "Vibe coding, widmo kryzysu i zwolnienia w USA" }
+  - { time: "22:06", seconds: 1326, title: "Data center na orbicie" }
+  - { time: "22:55", seconds: 1375, title: "Ile kodu naprawdę pisze AI? Brak danych z całej branży" }
+  - { time: "24:12", seconds: 1452, title: "Zapowiedź nr 2: Morgan Stanley i 15% mniej białych kołnierzyków" }
+  - { time: "25:04", seconds: 1504, title: "Oferty pracy po pandemii: USA, Europa i zmiana ról" }
+  - { time: "27:41", seconds: 1661, title: "Rynek w Polsce: domowa metryka z Just Join IT" }
+  - { time: "29:23", seconds: 1763, title: "Frontend, UX i layouty generowane przez AI" }
+  - { time: "30:28", seconds: 1828, title: "Czy AI zwiększyło naszą produktywność?" }
+  - { time: "32:26", seconds: 1946, title: "McKinsey: 80% czuje się produktywniej, 37% widzi wpływ na EBIT" }
+  - { time: "33:41", seconds: 2021, title: "Teatr produktywności" }
+  - { time: "34:06", seconds: 2046, title: "Zalew artefaktów i etap weryfikacji" }
+  - { time: "35:21", seconds: 2121, title: "Pętle weryfikacyjne, ADLC i fabryka AI: gdzie jest sufit?" }
+  - { time: "36:36", seconds: 2196, title: "Szybkie LGTM i poprawki, które wracają" }
+  - { time: "37:17", seconds: 2237, title: "Zweryfikujesz tylko to, na czym się znasz" }
+  - { time: "38:33", seconds: 2313, title: "Elon Musk i coroczna zapowiedź AGI" }
+  - { time: "39:23", seconds: 2363, title: "OpenAI i własna definicja AGI" }
+  - { time: "40:04", seconds: 2404, title: "Predykcje Artura: stabilizacja zamiast rewolucji" }
+  - { time: "41:33", seconds: 2493, title: "Predykcje Kamila: security i stare systemy do łatania" }
+  - { time: "43:35", seconds: 2615, title: "Limity tokenów, tańsze modele i ruch w OpenRouter" }
+  - { time: "44:59", seconds: 2699, title: "Złożoność oprogramowania będzie rosła" }
+  - { time: "45:59", seconds: 2759, title: "Prawa Lehmana i rok weryfikacji fabryk AI" }
+  - { time: "46:29", seconds: 2789, title: "Zakończenie i życzenia świąteczne" }
+
+takeaways:
+  - title: "Zapowiedzi rozjechały się z rynkiem"
+    text: "Nawet jeśli narzędzia potrafią pisać większość kodu, adopcja w dużych organizacjach trwa, tak jak trwała adopcja chmury. Wieszczona fala zwolnień białych kołnierzyków nie przyszła: liczba ofert w IT wraca do poziomów sprzed pandemii, zmienia się za to ich struktura."
+  - title: "Więcej AI to nie zawsze więcej zadowolenia"
+    text: "Z narzędzi AI korzysta coraz więcej programistów, ale odsetek nastawionych do nich pozytywnie spada. W tle jest strach o pracę, presja z góry i wypalenie od „jeszcze tylko jednego promptu”."
+  - title: "Poczucie produktywności to nie wynik"
+    text: "Większość ludzi czuje się produktywniej z AI, ale dużo mniej firm widzi to w wyniku finansowym. Wygenerowane artefakty trzeba przeczytać, uprościć i zweryfikować, a zweryfikować potrafimy tylko to, na czym sami się znamy."
+  - title: "Przyszły rok: security, koszty i złożoność"
+    text: "Spodziewamy się stabilizacji zamiast rewolucji, łatwiejszego wyszukiwania starych błędów bezpieczeństwa, limitów tokenów i tańszych modeli do wstępnej analizy oraz szybko rosnącej złożoności systemów, których kod coraz częściej generujemy."
+
+resources:
+  - kind: "Strona · projekt Kamila"
+    title: "Coding Is Solved"
+    text: "Oś czasu śmiałych predykcji liderów branży o AI zastępującym programistów, z licznikiem do terminu każdej z nich. Część już minęła, na część poczekamy jeszcze latami."
+    cta: "Otwórz codingissolved.com"
+    href: "https://codingissolved.com"
+    icon: "timer"
+    ctaIcon: "open_in_new"
+    accent: "primary"
+  - kind: "Ankieta · Stack Overflow"
+    title: "Developer Survey 2026: AI"
+    text: "Ile osób korzysta z narzędzi AI i jak się do nich odnosi. Na tej sekcji opiera się nasza rozmowa o tym, że używamy AI coraz częściej, a lubimy coraz mniej."
+    cta: "Czytaj na survey.stackoverflow.co"
+    href: "https://survey.stackoverflow.co/2026/ai"
+    icon: "query_stats"
+    ctaIcon: "open_in_new"
+    accent: "primary"
+  - kind: "Raport · McKinsey"
+    title: "The state of AI"
+    text: "Badanie, z którego pochodzi rozjazd między poczuciem produktywności a wpływem AI na wynik finansowy (EBIT) organizacji."
+    cta: "Czytaj na mckinsey.com"
+    href: "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+    icon: "monitoring"
+    ctaIcon: "open_in_new"
+    accent: "tertiary"
+  - kind: "Raport · OpenRouter"
+    title: "State of AI"
+    text: "Statystyki ruchu w bramce do modeli LLM, w tym podział wolumenu między modele chińskie i amerykańskie."
+    cta: "Czytaj na openrouter.ai"
+    href: "https://openrouter.ai/state-of-ai/2026"
+    icon: "hub"
+    ctaIcon: "open_in_new"
+    accent: "neutral"
+  - kind: "Wywiad · Dario Amodei"
+    title: "„90% kodu napisze AI”"
+    text: "Rozmowa w Council on Foreign Relations, w której padła zapowiedź, że w ciągu kilku miesięcy AI będzie pisać 90% kodu."
+    cta: "Otwórz cfr.org"
+    href: "https://www.cfr.org/event/ceo-speaker-series-dario-amodei-anthropic"
+    icon: "record_voice_over"
+    ctaIcon: "open_in_new"
+    accent: "neutral"
+  - kind: "Teoria · ewolucja oprogramowania"
+    title: "Prawa Lehmana"
+    text: "Prawa ewolucji oprogramowania, m.in. o złożoności, która rośnie, dopóki nie pracujemy nad jej ograniczaniem. Temat na osobny odcinek."
+    cta: "Czytaj na Wikipedii"
+    href: "https://en.wikipedia.org/wiki/Lehman%27s_laws_of_software_evolution"
+    icon: "account_tree"
+    ctaIcon: "open_in_new"
+    accent: "neutral"
