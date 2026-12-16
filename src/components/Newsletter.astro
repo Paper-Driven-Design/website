@@ -13,6 +13,7 @@ interface Props {
 
 const { variant = 'dark', id = 'newsletter' } = Astro.props;
 const action = site.newsletterAction;
+const subscribers = site.newsletterSubscribers;
 ---
 
 {
@@ -28,6 +29,14 @@ const action = site.newsletterAction;
             Raz na dwa tygodnie wysyłamy esencję: diagramy, szkice architektoniczne, wnioski z
             warsztatów i dodatkowe materiały do każdego odcinka. Zero spamu.
           </p>
+          {subscribers > 0 && (
+            <p class="flex items-center gap-2 mb-6 font-sans text-base text-dark-text">
+              <span class="block w-6 border-t-2 border-dashed border-dark-accent shrink-0" aria-hidden="true"></span>
+              <span>
+                Dołącz do ponad <strong>{subscribers}</strong> programistów i architektów, którzy już są na bieżąco.
+              </span>
+            </p>
+          )}
 
           <form
             class="flex flex-col sm:flex-row gap-3 max-w-xl"
@@ -93,6 +102,14 @@ const action = site.newsletterAction;
             architektonicznymi, wyciągiem z decyzji technicznych oraz linkiem do odsłuchu przed
             oficjalną premierą. Zero spamu.
           </p>
+          {subscribers > 0 && (
+            <p class="flex items-center gap-2 font-sans text-body-md text-on-surface">
+              <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">group</span>
+              <span>
+                Dołącz do ponad <strong>{subscribers}</strong> programistów i architektów, którzy już są na bieżąco.
+              </span>
+            </p>
+          )}
           <form
             class="flex flex-col sm:flex-row items-stretch gap-3 pt-3"
             method="post"
