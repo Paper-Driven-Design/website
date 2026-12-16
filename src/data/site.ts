@@ -44,6 +44,8 @@ export const site = {
   /** Formularz newslettera: endpoint zapisu do Brevo (projekt Vercel w katalogu api/).
    *  Pusty string = formularz działa w trybie demo (bez wysyłki). */
   newsletterAction: 'https://api.paperdriven.design/subscribe',
+  /** Liczba zapisanych do newslettera w dopisku „Dołącz do ponad N…”. Zaokrąglaj w dół. 0 = dopisek ukryty. */
+  newsletterSubscribers: 200,
 
   /** Dane kanału podcastowego (feed.xml dla Spotify / Apple Podcasts). */
   podcast: {
