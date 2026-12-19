@@ -106,6 +106,11 @@ Artur Wojnar — solutions architect, konsultant i prelegent. Pragmatyk projekto
     { label: 'RSS', href: '/feed.xml' },
   ],
 
+  /** Profile społecznościowe podcastu (nie platformy do słuchania): stopka i schema.org sameAs. */
+  social: [
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/paper-driven-design/' },
+  ],
+
   hosts: [
     {
       id: 'kamil',

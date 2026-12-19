@@ -34,8 +34,10 @@ export const isoDate = (date: Date) => date.toISOString().slice(0, 10);
 
 const youtubeId = (url: string) => url.match(/(?:youtu\.be\/|v=|\/embed\/|\/shorts\/)([\w-]{6,})/)?.[1];
 
-const externalPlatforms = () =>
-  site.platforms.filter((p) => /^https?:\/\//.test(p.href) && !('comingSoon' in p && p.comingSoon)).map((p) => p.href);
+const externalPlatforms = () => [
+  ...site.platforms.filter((p) => /^https?:\/\//.test(p.href) && !('comingSoon' in p && p.comingSoon)).map((p) => p.href),
+  ...site.social.map((s) => s.href),
+];
 
 const ids = {
   website: `${base}/#website`,

@@ -9,7 +9,7 @@ import { site } from '../data/site';
   >
     <Logo variant="dark" size="sm" />
 
-    <nav aria-label="Platformy podcastowe" class="flex flex-wrap items-center gap-6 text-sm font-mono text-dark-muted">
+    <nav aria-label="Platformy podcastowe i profile społecznościowe" class="flex flex-wrap items-center gap-6 text-sm font-mono text-dark-muted">
       {
         site.platforms.map((p) =>
           'comingSoon' in p && p.comingSoon ? (
@@ -22,6 +22,13 @@ import { site } from '../data/site';
             </a>
           ),
         )
+      }
+      {
+        site.social.map((s) => (
+          <a class="hover:text-dark-text transition-colors" href={s.href} rel="me noopener" target="_blank">
+            {s.label}
+          </a>
+        ))
       }
     </nav>
 
