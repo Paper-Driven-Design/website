@@ -1,0 +1,164 @@
+number: 6
+season: 1
+title: "PODSUMOWANIE 2026"
+shortTitle: "PDD #006 — Podsumowanie 2026"
+status: published
+badge: "NAJNOWSZY"
+date: 2026-12-29T11:00:00.000Z
+dateLabel: "29 grudnia 2026"
+monthLabel: "GRUDZIEŃ 2026"
+duration: "1:01:10"
+durationMinutes: 61
+
+summary: >-
+  Ostatni odcinek w 2026 roku. Podsumowujemy, co działo się u nas i co zaskoczyło nas w branży:
+  płatne IDE pod presją agentów, Rustoza, Temporal API, Dynamic Consistency Boundaries,
+  harness engineering i powrót do podstaw inżynierii.
+
+lead: >-
+  Czy płatne IDE umiera, dlaczego wszystko przepisujemy na Rusta i co przyjdzie po harness
+  engineeringu? Karteczka po karteczce przechodzimy przez rok 2026: od Node 26 i event sourcingu
+  po awarie GitHuba, przepalanie tokenów i model wytrenowany na tekstach sprzed 1900 roku.
+
+description: >-
+  Zaczynamy od własnego roku: nowa praca Artura i nauka pracy z agentami, start podcastu,
+  pierwszy rok meetupu Warsaw Software Architecture Group, wystąpienia na Build Stuff
+  i Programistoku. Potem idziemy karteczka po karteczce. Kamil pyta, czy płatne IDE przetrwa
+  w czasach agentów w terminalu, skąd wzięła się Rustoza i dlaczego twórca Ghostty wychodzi
+  z GitHuba. Artur opowiada o Temporal API w Node 26, nowościach w Emmetcie i Hermesie,
+  Dynamic Consistency Boundaries, event modelingu, MCP i A2A pod skrzydłami Agentic AI
+  Foundation oraz o Technology Radarze Thoughtworks, który wraca do podstaw inżynierii.
+  Rozmawiamy o drodze od prompt engineeringu przez context engineering do harness engineeringu,
+  o testach BDD i 350 scenariuszach przeklikiwanych przez LLM-a przez 9 godzin, o przepalaniu
+  tokenów i rachunkach za CI, o aplikacji do notatek zrobionej w jeden wieczór, o eksperymencie
+  z modelem wytrenowanym na tekstach sprzed 1900 roku i o tym, czym silnik szachowy różni się
+  od LLM-a. Na koniec plany na 2027: sesje modelowania na Miro, agregaty, event sourcing
+  i newsletter.
+
+tags:
+  - PODSUMOWANIE
+  - AI
+
+topics:
+  - PODSUMOWANIE ROKU
+  - AI
+  - RUST
+  - EVENT SOURCING
+  - HARNESS ENGINEERING
+
+audio:
+  url: "https://d3057vo2xyrx9j.cloudfront.net/episodes/006-podsumowanie-2026.mp3"
+  bytes: 58720903
+  size: "56 MB"
+  quality: "128 kbps"
+
+image: "https://d3057vo2xyrx9j.cloudfront.net/images/episodes/006-podsumowanie-2026-3000x3000.jpg"
+
+chapters:
+  - { time: "00:00", seconds: 0, title: "Ostatni odcinek w 2026 roku" }
+  - { time: "01:49", seconds: 109, title: "Rok Artura: nowa praca i nauka pracy z agentami" }
+  - { time: "03:59", seconds: 239, title: "Rok Kamila: start podcastu i pierwszy rok meetupu WSAG" }
+  - { time: "05:10", seconds: 310, title: "Artur o Warsaw Software Architecture Group" }
+  - { time: "06:20", seconds: 380, title: "Pomysł na fundację i warsztaty" }
+  - { time: "07:55", seconds: 475, title: "11 wystąpień: Build Stuff i Programistok" }
+  - { time: "09:44", seconds: 584, title: "Czy płatne IDE umiera? JetBrains pod presją" }
+  - { time: "13:49", seconds: 829, title: "Node 26 i Temporal API" }
+  - { time: "15:06", seconds: 906, title: "Emmett: event sourcing w Node" }
+  - { time: "16:25", seconds: 985, title: "Temporal API i łatka bezpieczeństwa w Node" }
+  - { time: "17:41", seconds: 1061, title: "Hermes: outbox, polling i MySQL" }
+  - { time: "19:47", seconds: 1187, title: "Rustoza: wszystko przepisujemy na Rusta" }
+  - { time: "21:43", seconds: 1303, title: "Jak Artur przepisywał serwis na Rusta" }
+  - { time: "22:36", seconds: 1356, title: "Rust wygrał ten rok marketingowo" }
+  - { time: "23:35", seconds: 1415, title: "Kompilator TypeScriptu przechodzi na Go" }
+  - { time: "24:13", seconds: 1453, title: "Dynamic Consistency Boundaries: Axon, Marten i Emmett" }
+  - { time: "26:56", seconds: 1616, title: "Vaughn Vernon i event modeling" }
+  - { time: "29:55", seconds: 1795, title: "Od prompt engineeringu do harness engineeringu" }
+  - { time: "31:08", seconds: 1868, title: "Książki pisane LLM-em" }
+  - { time: "32:16", seconds: 1936, title: "Co będzie po harness engineeringu?" }
+  - { time: "33:14", seconds: 1994, title: "MCP i A2A w Agentic AI Foundation" }
+  - { time: "34:28", seconds: 2068, title: "Thoughtworks Technology Radar: powrót do inżynierii" }
+  - { time: "35:28", seconds: 2128, title: "ADR-y, BDD i modelowanie wracają do łask" }
+  - { time: "36:20", seconds: 2180, title: "Harness w całym SDLC i testy BDD" }
+  - { time: "37:30", seconds: 2250, title: "350 scenariuszy testowych i LLM: 9 godzin" }
+  - { time: "38:52", seconds: 2332, title: "Playwright zamiast tokenów i testy eksploracyjne" }
+  - { time: "40:39", seconds: 2439, title: "Ghostty wychodzi z GitHuba" }
+  - { time: "41:51", seconds: 2511, title: "Własne Forgejo i rachunek na 35 tysięcy dolarów" }
+  - { time: "43:02", seconds: 2582, title: "Jakub Żulczyk o AI slopie" }
+  - { time: "43:46", seconds: 2626, title: "Aplikacja do notatek zrobiona w jeden wieczór" }
+  - { time: "45:20", seconds: 2720, title: "Model wytrenowany na tekstach sprzed 1900 roku" }
+  - { time: "49:42", seconds: 2982, title: "Patologiczny LLM" }
+  - { time: "51:02", seconds: 3062, title: "Jensen Huang i Nvidia zależna od jednej osoby" }
+  - { time: "52:20", seconds: 3140, title: "Narracja o buncie maszyn i szachy" }
+  - { time: "53:58", seconds: 3238, title: "Stockfish, Carlsen i czego silnik nie widzi" }
+  - { time: "56:36", seconds: 3396, title: "Piszcie komentarze" }
+  - { time: "57:39", seconds: 3459, title: "Plany na 2027: sesja modelowania na Miro" }
+  - { time: "59:20", seconds: 3560, title: "Blog Artura i newsletter" }
+  - { time: "1:00:21", seconds: 3621, title: "Życzenia na nowy rok" }
+
+takeaways:
+  - title: "Agenci zmieniają narzędzia, nie tylko kod"
+    text: "Rezygnacja z płatnego IDE stała się sygnałem „mam zaawansowany stos AI”, a GitHub ugina się pod ruchem generowanym przez agentów. Warto policzyć, co naprawdę daje nam narzędzie i ile kosztuje nas jego niestabilność."
+  - title: "Hype nie zastępuje pomiaru"
+    text: "Rust wygrał rok marketingowo, ale aplikację da się zepsuć w każdym języku. Podobnie z Dynamic Consistency Boundaries: zanim pójdziemy za modą, sprawdźmy, czy tego samego nie rozwiąże klasyczny event store i dobrze dobrana granica agregatu."
+  - title: "Podstawy inżynierii wracają"
+    text: "ADR-y, małe moduły, BDD, modelowanie procesów, testy end-to-end i zwykła komunikacja okazały się warunkiem sensownej pracy z agentami. Harness obejmuje cały proces wytwarzania, nie sam prompt."
+  - title: "LLM do eksploracji, skrypt do powtarzalności"
+    text: "350 scenariuszy przeklikiwanych przez LLM-a to 8–9 godzin na czterech symulatorach. Powtarzalne ścieżki lepiej przepisać na testy end-to-end, a agenta zostawić do testów eksploracyjnych."
+
+resources:
+  - kind: "Biblioteka · event sourcing"
+    title: "Emmett"
+    text: "Otwarta biblioteka Oskara Dudycza do event sourcingu w Node. W tym roku doszły m.in. bezpieczne przebudowywanie projekcji, integracja z Hono i wersjonowanie schematu zdarzeń."
+    cta: "Otwórz dokumentację"
+    href: "https://event-driven-io.github.io/emmett/"
+    icon: "bolt"
+    ctaIcon: "open_in_new"
+    accent: "primary"
+  - kind: "Biblioteka · projekt Artura"
+    title: "Hermes"
+    text: "Biblioteka do wzorca outbox. W tym roku dostała obsługę pollingu dla PostgreSQL i MongoDB oraz wsparcie MySQL (InnoDB)."
+    cta: "Zobacz na GitHubie"
+    href: "https://github.com/arturwojnar/hermes"
+    icon: "outbox"
+    ctaIcon: "open_in_new"
+    accent: "primary"
+  - kind: "Artykuł · Oskar Dudycz"
+    title: "Dynamic Consistency Boundary"
+    text: "Przemyślenia o DCB i o tym, na ile te same problemy da się rozwiązać na klasycznym event storze."
+    cta: "Czytaj na event-driven.io"
+    href: "https://event-driven.io/en/dynamic_consistency_boundary/"
+    icon: "account_tree"
+    ctaIcon: "open_in_new"
+    accent: "tertiary"
+  - kind: "Raport · Thoughtworks"
+    title: "Technology Radar"
+    text: "Wydanie, w którym dużo miejsca zajmuje powrót do podstaw inżynierii: dług poznawczy, Zero Trust, metryki DORA, testowalność i context engineering."
+    cta: "Czytaj na thoughtworks.com"
+    href: "https://www.thoughtworks.com/radar"
+    icon: "radar"
+    ctaIcon: "open_in_new"
+    accent: "neutral"
+  - kind: "Eksperyment · Michael Hla"
+    title: "Machina Mirabilis"
+    text: "Model językowy wytrenowany od zera na tekstach sprzed 1900 roku i próba sprawdzenia, czy sam dojdzie do idei mechaniki kwantowej i teorii względności."
+    cta: "Czytaj na michaelhla.com"
+    href: "https://michaelhla.com/blog/machina-mirabilis.html"
+    icon: "science"
+    ctaIcon: "open_in_new"
+    accent: "neutral"
+  - kind: "Dokumentacja · MDN"
+    title: "Temporal API"
+    text: "Nowe API do dat, stref czasowych i przesunięć czasu, które ma zastąpić obiekt Date."
+    cta: "Czytaj na MDN"
+    href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal"
+    icon: "schedule"
+    ctaIcon: "open_in_new"
+    accent: "neutral"
+  - kind: "Meetup · Warszawa"
+    title: "Warsaw Software Architecture Group"
+    text: "Meetup o architekturze oprogramowania, który Kamil współorganizuje. W 2026 roku miał swój pierwszy pełny rok."
+    cta: "Otwórz na Meetupie"
+    href: "https://www.meetup.com/warsaw-software-architecture-group/"
+    icon: "groups"
+    ctaIcon: "open_in_new"
+    accent: "neutral"
