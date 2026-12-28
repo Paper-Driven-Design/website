@@ -7,7 +7,7 @@ badge: "NAJNOWSZY"
 date: 2026-12-29T11:00:00.000Z
 dateLabel: "29 grudnia 2026"
 monthLabel: "GRUDZIEŃ 2026"
-duration: "1:01:10"
+duration: "1:00:36"
 durationMinutes: 61
 
 summary: >-
@@ -47,9 +47,9 @@ topics:
   - HARNESS ENGINEERING
 
 audio:
-  url: "https://d3057vo2xyrx9j.cloudfront.net/episodes/006-podsumowanie-2026.mp3"
-  bytes: 58720903
-  size: "56 MB"
+  url: "https://d3057vo2xyrx9j.cloudfront.net/episodes/006-podsumowanie-2026-v2.mp3"
+  bytes: 58175466
+  size: "55 MB"
   quality: "128 kbps"
 
 image: "https://d3057vo2xyrx9j.cloudfront.net/images/episodes/006-podsumowanie-2026-3000x3000.jpg"
@@ -69,31 +69,31 @@ chapters:
   - { time: "19:47", seconds: 1187, title: "Rustoza: wszystko przepisujemy na Rusta" }
   - { time: "21:43", seconds: 1303, title: "Jak Artur przepisywał serwis na Rusta" }
   - { time: "22:36", seconds: 1356, title: "Rust wygrał ten rok marketingowo" }
-  - { time: "23:35", seconds: 1415, title: "Kompilator TypeScriptu przechodzi na Go" }
-  - { time: "24:13", seconds: 1453, title: "Dynamic Consistency Boundaries: Axon, Marten i Emmett" }
-  - { time: "26:56", seconds: 1616, title: "Vaughn Vernon i event modeling" }
-  - { time: "29:55", seconds: 1795, title: "Od prompt engineeringu do harness engineeringu" }
-  - { time: "31:08", seconds: 1868, title: "Książki pisane LLM-em" }
-  - { time: "32:16", seconds: 1936, title: "Co będzie po harness engineeringu?" }
-  - { time: "33:14", seconds: 1994, title: "MCP i A2A w Agentic AI Foundation" }
-  - { time: "34:28", seconds: 2068, title: "Thoughtworks Technology Radar: powrót do inżynierii" }
-  - { time: "35:28", seconds: 2128, title: "ADR-y, BDD i modelowanie wracają do łask" }
-  - { time: "36:20", seconds: 2180, title: "Harness w całym SDLC i testy BDD" }
-  - { time: "37:30", seconds: 2250, title: "350 scenariuszy testowych i LLM: 9 godzin" }
-  - { time: "38:52", seconds: 2332, title: "Playwright zamiast tokenów i testy eksploracyjne" }
-  - { time: "40:39", seconds: 2439, title: "Ghostty wychodzi z GitHuba" }
-  - { time: "41:51", seconds: 2511, title: "Własne Forgejo i rachunek na 35 tysięcy dolarów" }
-  - { time: "43:02", seconds: 2582, title: "Jakub Żulczyk o AI slopie" }
-  - { time: "43:46", seconds: 2626, title: "Aplikacja do notatek zrobiona w jeden wieczór" }
-  - { time: "45:20", seconds: 2720, title: "Model wytrenowany na tekstach sprzed 1900 roku" }
-  - { time: "49:42", seconds: 2982, title: "Patologiczny LLM" }
-  - { time: "51:02", seconds: 3062, title: "Jensen Huang i Nvidia zależna od jednej osoby" }
-  - { time: "52:20", seconds: 3140, title: "Narracja o buncie maszyn i szachy" }
-  - { time: "53:58", seconds: 3238, title: "Stockfish, Carlsen i czego silnik nie widzi" }
-  - { time: "56:36", seconds: 3396, title: "Piszcie komentarze" }
-  - { time: "57:39", seconds: 3459, title: "Plany na 2027: sesja modelowania na Miro" }
-  - { time: "59:20", seconds: 3560, title: "Blog Artura i newsletter" }
-  - { time: "1:00:21", seconds: 3621, title: "Życzenia na nowy rok" }
+  - { time: "23:31", seconds: 1411, title: "Kompilator TypeScriptu przechodzi na Go" }
+  - { time: "24:09", seconds: 1449, title: "Dynamic Consistency Boundaries: Axon, Marten i Emmett" }
+  - { time: "26:52", seconds: 1612, title: "Vaughn Vernon i event modeling" }
+  - { time: "29:51", seconds: 1791, title: "Od prompt engineeringu do harness engineeringu" }
+  - { time: "31:04", seconds: 1864, title: "Książki pisane LLM-em" }
+  - { time: "32:12", seconds: 1932, title: "Co będzie po harness engineeringu?" }
+  - { time: "33:10", seconds: 1990, title: "MCP i A2A w Agentic AI Foundation" }
+  - { time: "34:24", seconds: 2064, title: "Thoughtworks Technology Radar: powrót do inżynierii" }
+  - { time: "35:24", seconds: 2124, title: "ADR-y, BDD i modelowanie wracają do łask" }
+  - { time: "36:16", seconds: 2176, title: "Harness w całym SDLC i testy BDD" }
+  - { time: "37:26", seconds: 2246, title: "350 scenariuszy testowych i LLM: 9 godzin" }
+  - { time: "38:48", seconds: 2328, title: "Playwright zamiast tokenów i testy eksploracyjne" }
+  - { time: "40:35", seconds: 2435, title: "Ghostty wychodzi z GitHuba" }
+  - { time: "41:47", seconds: 2507, title: "Własne Forgejo i rachunek na 35 tysięcy dolarów" }
+  - { time: "42:58", seconds: 2578, title: "Jakub Żulczyk o AI slopie" }
+  - { time: "43:42", seconds: 2622, title: "Aplikacja do notatek zrobiona w jeden wieczór" }
+  - { time: "45:17", seconds: 2717, title: "Model wytrenowany na tekstach sprzed 1900 roku" }
+  - { time: "49:08", seconds: 2948, title: "Patologiczny LLM" }
+  - { time: "50:28", seconds: 3028, title: "Jensen Huang i Nvidia zależna od jednej osoby" }
+  - { time: "51:46", seconds: 3106, title: "Narracja o buncie maszyn i szachy" }
+  - { time: "53:24", seconds: 3204, title: "Stockfish, Carlsen i czego silnik nie widzi" }
+  - { time: "56:02", seconds: 3362, title: "Piszcie komentarze" }
+  - { time: "57:05", seconds: 3425, title: "Plany na 2027: sesja modelowania na Miro" }
+  - { time: "58:46", seconds: 3526, title: "Blog Artura i newsletter" }
+  - { time: "59:47", seconds: 3587, title: "Życzenia na nowy rok" }
 
 takeaways:
   - title: "Agenci zmieniają narzędzia, nie tylko kod"
